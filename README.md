@@ -1,16 +1,36 @@
-# hala_chat
+# Hala Chat
+Flutter Room Based Communication Application
 
-A new Flutter project.
+## About The Project
+Hala Chat is a cross platform communication application developed using Flutter and Dart
+The application allows users to create join and discover dedicated chat rooms for real time messaging and instant seamless interactions
 
-## Getting Started
+## Features
+Splash Screen
+Login And Register System
+Browse Different Chat Rooms
+Multiple Communication Rooms
+Active Rooms Panel
+Chat Details Screen
+Search For Rooms and Users
+Responsive And Modern UI Design
+Real Time Integration
+Cross Platform Support Android And iOS
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+Flutter
+Dart
+WebSockets or Firebase APIs
+MVVM Architecture
+Provider
+BLoC
+Git and GitHub
 
-A few resources to get you started if this is your first Flutter project:
+## Developer
+Adel Sobhi Mohamed
+Flutter Developer
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Screenshots
+###App Screens
+![App Screens](./assets/images/App Screens.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
