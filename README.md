@@ -32,5 +32,5 @@ Flutter Developer
 
 ## Screenshots
 ###App Screens
-![App Screens](./assets/images/App Screens.png)
+![App Screens](./assets/images/App_screens.png)
 
